@@ -1,0 +1,33 @@
+# Core web framework
+fastapi
+uvicorn[standard]
+streamlit
+pandas
+
+# HTTP (replaces Playwright — no browser install needed)
+httpx[http2]
+
+# HTML parsing
+beautifulsoup4
+
+# Database (SQLite is built-in Python, ChromaDB for vectors)
+chromadb
+
+# LLM / AI
+langchain
+langgraph
+langchain-community
+ollama
+
+# Config / validation
+pydantic
+pydantic-settings
+email-validator
+
+# Optional: web search based discovery
+duckduckgo-search
+
+# Utilities
+python-dotenv
+orjson
+tenacity
